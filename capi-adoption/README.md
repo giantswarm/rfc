@@ -110,7 +110,7 @@ Getting rid of releases means that different Kubernetes or Apps versions can co-
 #### Provisioning
 
 For this reason, creating new management clusters should be an easy and effortless task. In this case, using CAPI to manage our management clusters seems like a good fit. It wouldn’t just be easy to create and manage our clusters, but we would be dogfooding the components that our solution is based on.
-The first management cluster in an installation can be bootstrapped following the [Bootstrap & Pivot approach recommended by CAPI.](https://cluster-api.sigs.k8s.io/clusterctl/commands/move.html#bootstrap--pivot) Additional management clusters that are required in the same installation can be created normally in the existing cluster.
+The first management cluster in an installation can be bootstrapped following the [Bootstrap & Pivot approach recommended by CAPI.](https://cluster-api.sigs.k8s.io/reference/clusterctl/commands/move.html#bootstrap--pivot) Additional management clusters that are required in the same installation can be created normally in the existing cluster.
 We can leverage the CAPI integration with cloud provider offerings to try reducing costs.
 
 #### Configuration
@@ -121,7 +121,7 @@ While working very well in the present configuration, it becomes problematic whe
 
 Currently it’s not possible to deploy basic core components on top of a vanilla Kubernetes cluster without access and dedicated configuration in installations repo and use of opsctl tool that is built to render the configuration for further steps in deployment.
 
-CAPI management clusters [are configured with a simple command.](https://cluster-api.sigs.k8s.io/clusterctl/commands/init.html) Similarly, we need to provide a way to install GiantSwarm core components.
+CAPI management clusters [are configured with a simple command.](https://cluster-api.sigs.k8s.io/reference/clusterctl/commands/init.html) Similarly, we need to provide a way to install GiantSwarm core components.
 
 ## Appendix
 
